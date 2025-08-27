@@ -1,0 +1,89 @@
+:root {
+  --color-gray: #e5e5e5;
+}
+#root {
+  margin: 0px 0px;
+  width: 100vw;
+  min-height: 100vh;
+  color: var(--color-gray);
+  background: linear-gradient(to top, #a36174, #71424f, #3d242b, #0a0607);
+}
+.container {
+  padding-top: 20vh;
+}
+.form-control {
+  max-width: 80px;
+}
+
+#break-label,
+#session-label {
+  margin: 40px;
+  width: 110%;
+}
+#session-label {
+  justify-content: center;
+  align-items: center;
+}
+#clock {
+  padding: 50px;
+  border: 6px solid var(--color-gray);
+  max-width: 500px;
+  max-height: 250px;
+  border-radius: 30px;
+  font-size: 100px;
+  font-family: "Orbitron", monospace;
+  letter-spacing: 3px;
+  font-weight: 200;
+}
+#timer-lable {
+  padding-top: 10px;
+}
+.btn {
+  font-size: 40px;
+  color: var(--color-gray);
+  padding: 20px;
+}
+.fa:hover,
+.btn:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+.fa-play, .fa-repeat{
+  color: white;
+  font-size: 2rem;
+}
+.fa-play:hover,
+.fa-pause:hover {
+  transform: scale(1.1);
+}
+.fa-play:active,
+.fa-pause:active {
+  transform: scale(0.9);
+}
+.fa-repeat:active {
+  transform: rotate(360deg);
+  transition: transform 1.3s ease;
+}
+
+/* For Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+@media (max-width: 480px) {
+  #clock {
+    font-size: 70px;
+  }
+  .col-6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
